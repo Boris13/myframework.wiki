@@ -2,6 +2,7 @@
 *  framework/core: файли ядра
 *   framework/models: класи моделі
 *   framework/controllers: класи контролера
+
  *   framework/views: файли представлення
 *    framework/view/layouts: шаблони
 
